@@ -23,8 +23,8 @@
         "react-date-object": "^2.1.9",
         "react-multi-date-picker": "^4.5.2",
         "tailwindcss": "^4.3.2",
-        "vite": "^8.1.2",
-        "vite-plugin-cjs-interop": "^4.0.3"
+        "vite": "^8.4.4",
+        "vite-plugin-cjs-interop": "^4.1.1"
     },
     "dependencies": {
         "clsx": "^2.1.1",
@@ -33,7 +33,7 @@
         "lucide-react": "^1.22.0",
         "react": "^19.2.7",
         "react-dom": "^19.2.7",
-        "react-router-dom": "^7.18.1",
+        "react-router-dom": "^7.18.8",
         "recharts": "^3.9.1"
     }
 }
